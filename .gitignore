@@ -1,31 +1,20 @@
-
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
 
 # Virtual environments
 venv/
 .venv/
 env/
 
-# Python cache
-__pycache__/
-*.pyc
-
 # Environment variables
 .env
-
-# Audio and video
-*.mp3
-*.mp4
-*.wav
-*.m4a
-
-# IDE
-.vscode/
-.idea/
-
+.env.*
 
 # Audio files
-*.mp3
 *.wav
+*.mp3
 *.m4a
 *.aac
 
@@ -35,6 +24,10 @@ __pycache__/
 *.mov
 *.avi
 
-# Temporary downloads
+# Downloaded media
 downloades/
 downloads/
+
+# IDE
+.vscode/
+.idea/
