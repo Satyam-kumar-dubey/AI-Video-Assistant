@@ -1,2 +1,23 @@
 
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
 .env
+
+# Audio and video
+*.mp3
+*.mp4
+*.wav
+*.m4a
+
+# IDE
+.vscode/
+.idea/

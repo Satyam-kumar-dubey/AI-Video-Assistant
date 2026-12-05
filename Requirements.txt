@@ -52,3 +52,5 @@ openai-whisper
 pydub
 requests
 yt-dlp
+langchain-chroma
+chromadb
