@@ -21,3 +21,20 @@ __pycache__/
 # IDE
 .vscode/
 .idea/
+
+
+# Audio files
+*.mp3
+*.wav
+*.m4a
+*.aac
+
+# Video files
+*.mp4
+*.mkv
+*.mov
+*.avi
+
+# Temporary downloads
+downloades/
+downloads/
